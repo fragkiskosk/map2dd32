@@ -1,0 +1,1 @@
+map2dd32 is a reverse engineering tool, used to convert .map files produced by IDA to dd32 database files read by x64dbg. Using map2dd32 makes it possible to use IDA function names in x32dbg making dynamic analysis more efficient
